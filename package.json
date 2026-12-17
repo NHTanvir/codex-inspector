@@ -1,0 +1,40 @@
+{
+  "name": "codex-inspector",
+  "version": "0.1.0",
+  "description": "DevTools for Codex CLI in the terminal: sessions, per-turn tokens, context fill, failed commands, one-file HTML report. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "codex-inspector": "dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "codex-cli",
+    "devtools",
+    "tokens",
+    "context-window",
+    "rollout",
+    "session-inspector"
+  ]
+}
